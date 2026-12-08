@@ -1,0 +1,13 @@
+/* Custom AdminLTE */
+
+.content-wrapper {
+    min-height: calc(100vh - 114px);
+}
+
+.brand-text {
+    font-weight: 500 !important;
+}
+
+.main-footer {
+    font-size: 14px;
+}
